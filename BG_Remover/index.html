@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>QRify | BG Remover</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.4.0/dist/tf.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/body-pix@2.2.0/dist/body-pix.min.js"></script>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-left">
+      <div class="logo"><span>QR</span>ify</div>
+    </div>
+  </nav>
+
+  <!-- MAIN -->
+  <div class="container single">
+    <div class="card">
+      <h1>Background Remover</h1>
+      <p>Remove image background instantly (frontend only)</p>
+
+      <input type="file" id="imgInput" accept="image/*">
+      <button id="removeBtn" class="primary">Remove Background</button>
+
+      <div class="qr-box" id="outputBox">
+        <span>Your processed image will appear here</span>
+      </div>
+
+      <button id="downloadBtn" class="secondary">Download Image</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
